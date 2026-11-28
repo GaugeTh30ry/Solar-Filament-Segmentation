@@ -4,6 +4,10 @@ Kaggle research notebooks for the MAGFiLO 1.0 solar filament segmentation challe
 
 This repository contains work in progress exported from Kaggle. The notebooks retain their original code, metadata, and saved outputs; filenames have been simplified for navigation.
 
+## Current work
+
+I’m investigating why Surya scored lower than the U-Net++ baseline on solar filament segmentation. The original Surya run reached a validation panoptic quality (PQ) of 0.128 at epoch 14. I reproduced an overflow in the Dice loss calculation on a training image and verified that computing the loss in 32-bit precision fixed the overflow. A new run is underway to see how that change affects validation PQ.
+
 ## Notebooks
 
 | Notebook | Contents |
